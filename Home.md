@@ -1,3 +1,1 @@
-Hello!
-
-This is a test for a casino website home page.
+![Test image](https://spacefortunacasino.com/storage/2023/01/Logo_Full_f69a16eae6-1-150x75.png)
